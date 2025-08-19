@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+
+}
+html{
+    height: 100%;
+    width: 100%;
+}
+#allObjects{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}       
+.object{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+#red{
+  background-color: red;
+}
+#green{
+  background-color: rgb(9, 236, 9);
+}
+#blue{
+  background-color: blue;
+}
+#yellow{
+  background-color: rgb(255, 255, 0);
+}
+#allContainers{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.container{
+    width: 200px;
+    height: 300px;
+    display: flex;
+    flex-flow: wrap-reverse;
+}
+#redContainer{
+    border: 5px solid red;
+    border-top: hidden;
+}
+#greenContainer{
+    border: 5px solid rgb(9, 236, 9);
+    border-top: hidden;
+}
+#blueContainer{
+    border: 5px solid blue;
+    border-top: hidden;
+}
+#yellowContainer{
+    border: 5px solid rgb(255, 255, 0);
+    border-top: hidden;
+}
